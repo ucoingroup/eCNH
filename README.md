@@ -121,11 +121,11 @@ eCNH 是一个以离岸华夏币（CNH）为锚定目标的社区代币项目，
 
 ## 五、经济稳定性
 
-> **经济稳定性**：每年 eCNH 增加流通量不超过总量的 **0.03–3%**，防止通胀通缩，维护经济系统的稳定运行。
+> **经济稳定性**：每年 eCNH 增加流通量不超过总量的 **0.03–0.3%**，防止通胀通缩，维护经济系统的稳定运行。
 
 > Economic Stability — Annual eCNH circulation growth is capped at 0.03–3% of the total supply to prevent inflation or deflation, maintaining stable economic operations.
 
-按 100 万亿总量折算，年度新增流通量约在 **300 亿至 3 万亿 eCNH** 之间。区间跨度达 100 倍，说明这是原则性上限而非精确公式。
+按 100 万亿总量折算，年度新增流通量约在 **300 亿至 3 千亿 eCNH** 之间。区间跨度达 10 倍，说明这是原则性上限而非精确公式。
 
 ---
 
