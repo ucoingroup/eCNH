@@ -69,7 +69,7 @@ eCNH 是一个以离岸华夏币（CNH）为锚定目标的社区代币项目，
 
 > 未来目标稳定机制，Andromeda 1 eCNH ≈ 1 eCNH ≈ 1 CNH。
 >
-> 未来目标 **1 eCNH ≈ 1 CNH**，每日 / 每月允许 **±1–3% 波动**，同时通过与 eaco 和 USDC、USDT、PYUSD、EURC 等稳定币配对；等 **100 万亿 eCNH** 全部流通之后，后续可以开通 SOL、BTC、ETH、BNB、AVAX、DOGE、TRX 等的兑换流通联动机制，确保价值稳定性。
+> 未来目标 **1 eCNH ≈ 1 CNH**，每日允许 **±1–3% 波动**，同时通过与 eaco 和 USDC、USDT、PYUSD、EURC 等稳定币配对；等 **100 万亿 eCNH** 全部流通之后，后续可以开通 SOL、BTC、ETH、BNB、AVAX、DOGE、TRX 等的兑换流通联动机制，确保价值稳定性。
 
 **English**
 
