@@ -37,7 +37,7 @@
 | 项目 | 值 |
 |---|---|
 | 名称 / 符号 | eCNH ｜ Earth CNH ｜ 离岸华夏币 |
-| 公链 | Solana（SPL 代币；官网原文未以文字直写「Solana」，由 Solscan 与 Orb 链接及地址格式可推定） |
+| 公链 | Solana（SPL TOKEN-2022代币） |
 | 合约地址（CA） | `7GQnqthWKa5v2GqXYWhmgWZY5mCRrniwK3Xuinm9GKw5` |
 | 总供应量 | 100 万亿 eCNH（100 trillion） |
 | 锚定目标 | 1 eCNH ≈ 1 CNH（未来目标，非当前已实现） |
